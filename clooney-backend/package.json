@@ -1,0 +1,13 @@
+{
+  "name": "clooney-backend-test",
+  "version": "1.0.0",
+  "description": "API key test for Clooney Backend Agent",
+  "main": "test_api_key.js",
+  "scripts": {
+    "test": "node test_api_key.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "dotenv": "^16.6.1"
+  }
+}
